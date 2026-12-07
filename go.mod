@@ -17,7 +17,7 @@ require (
 	github.com/knadh/koanf/v2 v2.4.1
 	github.com/moby/moby/api v1.57.0
 	github.com/moby/moby/client v0.6.3
-	github.com/osrg/gobgp/v4 v4.11.0
+	github.com/osrg/gobgp/v4 v4.12.0
 	github.com/ovn-kubernetes/libovsdb v0.9.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
