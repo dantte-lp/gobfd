@@ -9,7 +9,7 @@
     "npm": "12.2.1"
   },
   "dependencies": {
-    "release-please": "17.11.2"
+    "release-please": "17.13.1"
   },
   "overrides": {
     "@xmldom/xmldom": "0.8.15",
